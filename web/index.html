@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KB Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- ===== Left sidebar: conversations ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">KB</div>
+      <div>
+        <div class="brand-name">KB Assistant</div>
+        <div class="brand-sub">Knowledge Base</div>
+      </div>
+    </div>
+    <button class="btn btn-primary btn-block" id="newChatBtn">
+      <span class="icon" data-icon="plus"></span> New chat
+    </button>
+    <div class="sidebar-label">Recent chats</div>
+    <nav class="chat-list" id="chatList" aria-label="Recent chats"></nav>
+    <div class="sidebar-footer">
+      <div class="status" id="status"><span class="dot"></span><span id="statusText">Connecting…</span></div>
+    </div>
+  </aside>
+
+  <!-- ===== Main: conversation ===== -->
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Show chats"><span class="icon" data-icon="menu"></span></button>
+      <div class="topbar-title" id="chatTitle">New chat</div>
+      <label class="doc-picker" title="Choose the document the assistant answers from">
+        <span class="icon" data-icon="file"></span>
+        <span class="hide-sm">Document</span>
+        <select id="docSelect" aria-label="Document to ask about">
+          <option value="">All documents</option>
+        </select>
+      </label>
+    </header>
+    <section class="messages" id="messages" aria-live="polite"></section>
+
+    <footer class="composer-wrap">
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" placeholder="Ask a question…" aria-label="Your question"></textarea>
+        <button type="submit" class="send-btn" id="sendBtn" aria-label="Send"><span class="icon" data-icon="send"></span></button>
+      </form>
+      <div class="composer-hint">Answers come only from the selected document (or all documents) and show the passages they are based on.</div>
+    </footer>
+  </main>
+
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

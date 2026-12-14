@@ -1,0 +1,42 @@
+[project]
+name = "kb-assistant"
+version = "0.1.0"
+description = "AI Knowledge Base Assistant over SharePoint documents (local PoC)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # LLM
+    "anthropic",
+    # API + web UI (served by FastAPI)
+    "fastapi",
+    "uvicorn[standard]",
+    "httpx",
+    "python-multipart",   # file uploads
+    # Database / vector store
+    "numpy",
+    # Local embeddings + re-ranker
+    "sentence-transformers",
+    "torch",
+    # Document parsing
+    "pymupdf",
+    "python-docx",
+    "openpyxl",
+    "xlrd",
+    "rapidocr-onnxruntime",
+    # SharePoint (Microsoft Graph)
+    "msal",
+    # Config
+    "pydantic>=2",
+    "pydantic-settings",
+    "pinecone>=10.3.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

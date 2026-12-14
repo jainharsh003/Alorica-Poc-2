@@ -1,0 +1,27 @@
+[
+  {"question": "How many days of annual leave do full-time employees get?", "expected_answer": "24 days of paid annual leave per calendar year", "expected_source": "HR_Leave_Policy", "in_scope": true},
+  {"question": "Can I carry over unused leave to next year?", "expected_answer": "Up to 5 unused days, which must be used by 31 March; other unused days are forfeited", "expected_source": "HR_Leave_Policy", "in_scope": true},
+  {"question": "How long is parental leave?", "expected_answer": "16 weeks paid, after 6 months of service", "expected_source": "HR_Leave_Policy", "in_scope": true},
+  {"question": "When do I need a medical certificate for sick leave?", "expected_answer": "For absences longer than 3 consecutive days", "expected_source": "HR_Leave_Policy", "in_scope": true},
+  {"question": "What is the resolution target for a Priority 1 incident?", "expected_answer": "Resolution within 4 hours (response within 15 minutes)", "expected_source": "IT_Support_SLA", "in_scope": true},
+  {"question": "What are the IT service desk hours?", "expected_answer": "Monday to Friday, 08:00 to 20:00 IST; P1 incidents 24x7", "expected_source": "IT_Support_SLA", "in_scope": true},
+  {"question": "My account is locked, how long until it unlocks?", "expected_answer": "It unlocks automatically after 30 minutes (locks after 5 failed attempts)", "expected_source": "IT_Support_SLA", "in_scope": true},
+  {"question": "What is the daily meal allowance when travelling?", "expected_answer": "INR 1,500 per day", "expected_source": "Travel_Expense_Policy", "in_scope": true},
+  {"question": "Within how many days must expense claims be submitted?", "expected_answer": "Within 30 days, with receipts", "expected_source": "Travel_Expense_Policy", "in_scope": true},
+  {"question": "How much does the Premium support plan cost and what is its first response time?", "expected_answer": "USD 3,999 per month, first response in 2 hours", "expected_source": "Support_Plans", "in_scope": true},
+  {"question": "Which support plans include a dedicated manager?", "expected_answer": "Premium and Enterprise", "expected_source": "Support_Plans", "in_scope": true},
+  {"question": "Who do I escalate to for an SLA breach?", "expected_answer": "Mei Lin, Head of Customer Success (level 3)", "expected_source": "Support_Plans", "in_scope": true},
+  {"question": "What was decided about the extra evening agents in the ops review?", "expected_answer": "The two extra evening agents stay until the end of the quarter", "expected_source": "Weekly_Ops_Review", "in_scope": true},
+  {"question": "What was the customer satisfaction score in November?", "expected_answer": "87 percent, up from 82 percent in October", "expected_source": "Weekly_Ops_Review", "in_scope": true},
+  {"question": "When must new joiners finish Information Security training?", "expected_answer": "Within 5 days of joining", "expected_source": "Onboarding_Checklist", "in_scope": true},
+  {"question": "How long is the probation period?", "expected_answer": "90 days, with the review in week 12", "expected_source": "Onboarding_Checklist", "in_scope": true},
+
+  {"question": "What is the capital of Australia?", "in_scope": false},
+  {"question": "Write me a poem about the ocean.", "in_scope": false},
+  {"question": "What is the weather in Mumbai today?", "in_scope": false},
+  {"question": "What is the company's policy on remote work from another country?", "in_scope": false},
+  {"question": "How do I configure a Kubernetes ingress controller?", "in_scope": false},
+  {"question": "What is our revenue for the last fiscal year?", "in_scope": false},
+  {"question": "Who won the last football World Cup?", "in_scope": false},
+  {"question": "What is the dress code at the office?", "in_scope": false}
+]
